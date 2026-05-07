@@ -1,0 +1,11 @@
+gmssl
+# 国密双棘轮通信系统依赖
+pycryptodome>=3.18.0
+cryptography>=41.0.0
+pyyaml>=6.0
+colorama>=0.4.6
+# 注：国密算法实现已在项目中，无需额外依赖
+
+# 测试依赖
+pytest>=7.4.0
+pytest-cov>=4.1.0
